@@ -1,0 +1,7 @@
+npm run dev
+
+# Git 
+git init
+git add .
+git commit -m "Initial React project setup"
+git branch -M main
